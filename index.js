@@ -14,6 +14,7 @@ server.listen(PORT);
 // Listeners
 server.on("listening", () => {
     console.log(`Server listening on port ${PORT}`);
+    console.log(`funcionando???, hasta aquí sí, ahora a probarlo`);
 });
 
 server.on("error", (error) => {
