@@ -1,0 +1,36 @@
+
+###
+GET http://localhost:3000/api/autores
+
+###
+GET http://localhost:3000/api/autores/1
+
+###
+POST http://localhost:3000/api/autores
+Content-Type: application/json
+
+{
+  "nombre": "Autor Nuevo",
+  "email": "nuevo@example.com",
+  "imagen": "foto.jpg"
+}
+###
+GET http://localhost:3000/api/posts
+
+###
+GET http://localhost:3000/api/posts/1
+
+###
+POST http://localhost:3000/api/posts
+Content-Type: application/json
+
+{
+  "titulo": "Mi primer post",
+  "descripcion": "Contenido del post",
+  "fecha_creacion": "2026-06-11",
+  "categoria": "General",
+  "autor_id": 1
+}
+
+###
+GET http://localhost:3000/api/posts/autor/1

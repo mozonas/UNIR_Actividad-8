@@ -1,7 +1,18 @@
 const router = require('express').Router();
 
-router.get('/', (req, res) => {
-    res.json({ message: 'Autores OK' });
-});
+const {
+    getAutores,
+    getAutorById,
+    createAutor
+} = require('../../controllers/autores.controller');
+
+// GET /api/autores
+router.get('/', getAutores);
+
+// GET /api/autores/:id
+router.get('/:id', getAutorById);
+
+// POST /api/autores
+router.post('/', createAutor);
 
 module.exports = router;
